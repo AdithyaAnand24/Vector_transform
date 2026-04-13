@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 # Initial vector
-initial_vector = np.array([1, 4, 2, 8, 5, 7], dtype=int)
+initial_vector = np.array([1,0,9,8,6,3], dtype=int)
 
 def save_csv(results, filename='simulation_results.csv'):
     """Save simulation results to a CSV file."""
